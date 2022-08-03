@@ -12,8 +12,8 @@
 
 ## このページについて
 
-* 本ページの利用条件は [MIT License](https://ja.wikipedia.org/wiki/MIT_License) に従います．
-* 本ページ URL の QR コード：<br/>
+* 利用条件は [MIT License](https://ja.wikipedia.org/wiki/MIT_License) に従います．
+* URL の QR コード：<br/>
 ![ktysd outreach wiki](https://user-images.githubusercontent.com/20412953/182507693-4805c295-4b03-4144-a57c-02da6c31f2ad.png)
 
 
