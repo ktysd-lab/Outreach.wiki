@@ -10,5 +10,10 @@
 * 物体運動のシミュレーション 《高校生，対面》　こちら
   * 物体の運動を，コンピュータで求める方法を体験します．機械的なカラクリの運動方程式は，手計算では解けないことが多いです．コンピュータを使うと，簡単に解けて，カラクリの運動をアニメーション表示できます．
 
-## このページ
+## このページについて
+
+* 本ページの利用条件は [MIT License](https://ja.wikipedia.org/wiki/MIT_License) に従います．
+* 本ページ URL の QR コード：<br/>
+![ktysd outreach wiki](https://user-images.githubusercontent.com/20412953/182507693-4805c295-4b03-4144-a57c-02da6c31f2ad.png)
+
 
