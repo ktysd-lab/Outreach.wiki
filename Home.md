@@ -13,7 +13,6 @@
 ## このページについて
 
 * 利用条件は [MIT License](https://ja.wikipedia.org/wiki/MIT_License) に従います．
-* URL の QR コード：<br/>
-![ktysd outreach wiki](https://user-images.githubusercontent.com/20412953/182507693-4805c295-4b03-4144-a57c-02da6c31f2ad.png)
-
+* URL の QR コード：
+<img width="111" height="111" alt="Outreach-wiki" src="https://github.com/user-attachments/assets/e3724d14-5abb-4cc3-9f0a-1cdf06d752c1" />
 
