@@ -13,6 +13,7 @@
 ## このページについて
 
 * 利用条件は [MIT License](https://ja.wikipedia.org/wiki/MIT_License) に従います．
+* URL： https://github.com/ktysd-lab/Outreach/wiki
 * URL の QR コード：
 <img width="111" height="111" alt="Outreach-wiki" src="https://github.com/user-attachments/assets/e3724d14-5abb-4cc3-9f0a-1cdf06d752c1" />
 
